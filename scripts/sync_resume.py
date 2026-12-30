@@ -19,7 +19,7 @@ headings = {
     "summary": r"PROFESSIONAL SUMMARY",
     "competencies": r"(?:CORE COMPETENCIES|CORE SKILLS|SKILLS)",
     "experience": r"(?:PROFESSIONAL EXPERIENCE|WORK EXPERIENCE|EXPERIENCE)",
-    "projects": r"(?:DATA ANALYTICS PROJECTS|PROJECTS)",
+    "projects": r"(?:DATA ANALYTICS PROJECTS|FEATURED ANALYTICS PROJECTS|PROJECTS)",
     "certifications": r"CERTIFICATIONS(?: & PROJECTS)?",
     "education": r"EDUCATION",
 }
